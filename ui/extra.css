@@ -1,0 +1,35 @@
+#runbar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--faint)}
+#runbar .frame{min-height:51px;gap:6px;color:var(--muted);font-size:.875rem;font-weight:550}
+#runbar .inline:before{content:'';background:#3eab79;display:inline-block;width:7px;height:7px;flex-shrink:0;border-radius:20px}
+.kill{display:flex;align-items:center;gap:6px;background:var(--errbg);color:var(--err);border-radius:26px;padding:8px 13px;font-weight:650;white-space:nowrap;min-height:36px}
+#offline{position:sticky;top:51px;z-index:6;background:var(--warnbg);color:var(--warn);font-size:.9rem;font-weight:600;text-align:center;padding:10px 15px}
+#offline:not([hidden]) ~ main{opacity:.6}
+body.disconnected #runbar .inline:before{background:var(--err)}
+#login{display:grid;place-items:center;min-height:100svh;padding:20px;background:radial-gradient(ellipse at 86% 0,var(--lite),transparent 53%)}
+#auth{width:min(100%,394px);padding:27px 24px;box-shadow:var(--float)}
+#auth .mark{margin-bottom:26px;font-size:1.75rem}#brand{width:50px;height:50px;border-radius:16px 16px 16px 4px}
+#auth p{font-size:.96rem;margin:7px 0 15px}#auth h1{font-size:1.35rem}
+.line{display:block;color:var(--muted);font-size:.89rem;font-weight:560;margin:14px 0}
+.line input:not([type=checkbox],[type=range]){display:block;width:100%;margin-top:7px;text-align:left;padding:11px 12px;color:var(--text);font-weight:500;height:46px}
+#networkForm .link{margin:0 0 13px}
+#network a{color:var(--green);display:inline-block;padding:8px 0;font-weight:650}
+#network .datum b,.grow small,.foot,.actionRow small{overflow-wrap:anywhere}
+#sheetError{position:sticky;top:65px;z-index:3;padding:10px 20px;background:var(--errbg);margin:0;font-weight:550}
+#sheetError.ok{background:var(--lite);color:var(--green)}
+.rawline{margin:8px 0 16px;color:var(--muted);font-size:.84rem;text-align:left}
+.hero .next b{white-space:normal;line-height:1.3}
+.calcline input[type=number]{width:100%}
+.action.wide+.action.wide{margin-top:10px}
+#measureBtns{margin-top:10px}
+#tests .device{text-align:left}
+#events time,.log time{max-width:98px;white-space:normal}
+.action,.actionRow,.seg button{overflow-wrap:anywhere}
+div.panel.row .danger{min-width:76px}
+#runbar .inline{line-height:1.3}
+@media(max-width:770px){main{padding-top:12px}.bar .demo{gap:4px}.kill{padding:7px 11px}.sheetEnd .action{min-height:44px}}
+@media(max-width:390px){.bar .demo span{display:none}.bar .demo{width:36px;justify-content:center}.bar>.flex{gap:5px}.demo{padding:0!important}#runbar .frame{font-size:.8rem}#runbar .inline{font-size:.8rem}.metric .label{font-size:.81rem}}
+.pageTop .tag{display:inline-flex;min-height:36px}
+@media(max-width:550px){.pageTop{position:relative;align-items:flex-start}.pageTop>div:has(+.tag) h1{padding-right:134px;min-height:34px}.pageTop .tag{position:absolute;top:-3px;right:0;font-size:.86rem}}
+.sheetHead .kill{font-size:.84rem;min-height:36px}
+@media(max-width:410px){.sheetHead{gap:7px}.sheetHead .kill{font-size:.78rem;padding:6px 9px}.sheetHead .kill .icon{display:none}.sheetHead h2{font-size:1.04rem}}
+.sheetHead .round{flex-shrink:0}

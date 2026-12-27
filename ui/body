@@ -1,0 +1,18 @@
+</style></head>
+<body>
+<div id="login"><form id="auth" class="card">
+<div class="mark"><span id="brand" class="logo"></span><span>Guzbox <em>One</em></span></div>
+<h1>Вход в панель</h1>
+<p>Введи ключ бокса. Это пароль сети GUZBOX_ONE.</p>
+<label class="line">Ключ доступа<input type="password" id="code" name="key" autocomplete="current-password" maxlength="32" autocapitalize="off" spellcheck="false" required></label>
+<div id="message" class="formError" hidden role="status"></div>
+<button class="action wide" type="submit">Подключиться</button>
+<small class="gap">Локальное управление · ESP32</small>
+</form></div>
+<header hidden></header>
+<div id="runbar" hidden></div>
+<div id="offline" role="alert" hidden>Связь потеряна. На экране последние данные. Команды могут не дойти.</div>
+<main hidden></main><dialog aria-labelledby="sheetTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
