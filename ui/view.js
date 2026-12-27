@@ -38,7 +38,7 @@ function reason(i){
   if(S.lock)return 'Полив заблокирован';
   if(S.phase)return (S.phase===1?'Подача · ':'Впитывание · ')+timeLeft(S.wait);
   if(S.pause)return 'Пауза · '+timeLeft(S.pause);
-  if(S.auto&&S.due>=0)return S.due?'Резерв через '+timeLeft(S.due):(S.reason==='Проверь датчик и калибровку грунта'?'Резерв ожидает разрешения подачи':S.reason||'Резерв');
+  if(S.auto&&S.reserveWait>=0)return S.reserveWait?'Резерв через '+timeLeft(S.reserveWait):(S.reason==='Проверь датчик и калибровку грунта'?'Резерв ожидает разрешения подачи':S.reason||'Резерв');
   return S.reason||(S.auto?'Авто · ниже '+cfg().start+' %':'Только вручную');
  }
  if(i===0&&(S.v[0]==null||S.over))return 'Защита по температуре';

@@ -207,7 +207,7 @@ void status(){
   s+="],\"auto\":";s+=int(g.irrigate);
   s+=",\"reserve\":";s+=g.reserveHours;
   s+=",\"backup\":";s+=int(g.backupDose);
-  s+=",\"due\":";s+=g.reserveDue<0?-1:int(g.reserveDue>g.t?(g.reserveDue-g.t+999)/SEC:0);
+  s+=",\"reserveWait\":";s+=g.reserveDue<0?-1:int(g.reserveDue>g.t?(g.reserveDue-g.t+999)/SEC:0);
   s+=",\"heat\":";s+=int(g.heat);s+=",\"damp\":";s+=int(g.damp);
   s+=",\"over\":";s+=int(g.overheat);s+=",\"cold\":";s+=int(g.coldNow());
   s+=",\"fan\":";s+=left(g.ventEnd);
